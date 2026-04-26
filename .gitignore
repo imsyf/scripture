@@ -134,3 +134,12 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# etc
+dist
+.env*
+!.env.example
+*.tsbuildinfo
+.cache
+.DS_Store
+*.pem
